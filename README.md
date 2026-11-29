@@ -147,7 +147,7 @@
 
 <!--START_SECTION:activity-->
 
-1. 💪 Opened PR [#87](https://github.com/ernesg93/CYNDY-app/pull/87) in [ernesg93/CYNDY-app](https://github.com/ernesg93/CYNDY-app)
+1. 🎉 Merged PR [#89](https://github.com/ernesg93/CYNDY-app/pull/89) in [ernesg93/CYNDY-app](https://github.com/ernesg93/CYNDY-app)
 
 <!--END_SECTION:activity-->
 
